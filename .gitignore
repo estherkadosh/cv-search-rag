@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+chroma_db/
+chroma_db_clean/
+.DS_Store
+.env.*
+!.env.example
+keys.txt
+*.pem
+*.key
