@@ -1,5 +1,7 @@
 # CV Search RAG: answers with checked citations, or a refusal
 
+[![ci](https://github.com/estherkadosh/cv-search-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/estherkadosh/cv-search-rag/actions/workflows/ci.yml)
+
 Ask questions across five CV PDFs and get a short answer in which every sentence
 cites a file and a page, or a fixed refusal when the documents do not contain
 the answer. The citations are checked in code, not only requested in the prompt.
@@ -54,6 +56,8 @@ Tests need no key and no model: `pip install -r requirements-dev.txt`, `pytest`.
 `pdf_search_engine.ipynb` walks through the same functions step by step.
 
 ## Results
+
+![Similarity search finds the answer more often](docs/results.svg)
 
 2026-12-16, `gpt-4o-mini`, temperature 0, one run per mode. 24 questions: 16 with
 an answer in the CVs and 8 without. Every answer and passage is in
