@@ -1,6 +1,7 @@
 """Run the gold questions with both retrieval modes. About 50 to 100 model calls.
 
-Writes output/evaluation.json: totals, every answer and every retrieved passage.
+Writes output/evaluation-<model>.json: totals, every answer and every retrieved passage.
+The gpt-4o-mini run of 2026-12-16 is output/evaluation.json.
 """
 import datetime
 import json
@@ -12,7 +13,6 @@ from dotenv import load_dotenv
 import rag
 
 GOLD = rag.DATA_DIR / "gold_questions.json"
-OUTPUT = rag.ROOT / "output" / "evaluation.json"
 
 
 # 1- Score one question
@@ -63,7 +63,8 @@ def main():
     store, chunks = rag.build_index()
     generate = rag.openai_generate()
     gold = json.loads(GOLD.read_text(encoding="utf-8"))
-    report = {"date": datetime.date.today().isoformat(), "model": os.getenv("CHAT_MODEL") or "gpt-4o-mini",
+    model = os.getenv("CHAT_MODEL") or rag.DEFAULT_MODEL
+    report = {"date": datetime.date.today().isoformat(), "model": model,
               "embeddings": rag.EMBED_MODEL, "chunks": chunks, "k": rag.K, "modes": {}}
     for mode in rag.MODES:
         rows = [score(q, rag.answer_question(q["question"], store, generate, mode)) for q in gold]
@@ -73,8 +74,9 @@ def main():
             if not r["correct"]:
                 print("BAD", r["id"], r["status"], "evidence" if r["evidence_retrieved"] else "NO EVIDENCE", "|",
                       r["question"], "|", r["answer"][:200])
-    OUTPUT.parent.mkdir(exist_ok=True)
-    OUTPUT.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    out = rag.ROOT / "output" / f"evaluation-{model}.json"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
