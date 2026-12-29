@@ -1,0 +1,2683 @@
+{
+ "date": "2026-12-16",
+ "model": "gpt-4o-mini",
+ "embeddings": "all-MiniLM-L6-v2",
+ "chunks": 10,
+ "k": 6,
+ "modes": {
+  "similarity": {
+   "summary": {
+    "questions": 24,
+    "answerable": 16,
+    "unanswerable": 8,
+    "evidence_retrieved": 16,
+    "correct_answers": 16,
+    "wrong_refusals": 0,
+    "correct_refusals": 7,
+    "drafts": 17,
+    "drafts_passing_citation_checks_first_time": 17,
+    "repaired": 0,
+    "rejected": 0
+   },
+   "rows": [
+    {
+     "id": 1,
+     "question": "Who knows Kubernetes?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Tessa Cloudwhistle knows Kubernetes as part of her skills listed in her resume [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "question": "Who studied at Moonkite University?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick studied at Moonkite University, where he earned a BSc in Statistics from 2019 to 2022 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "question": "Which candidate speaks French?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Tessa Cloudwhistle speaks French [6].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "question": "Who speaks German?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova speaks German and English [3].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "question": "Who has worked with Figma?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Lior Sketchmallow has experience with Figma as part of their skills in product design [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "question": "Which candidate built Python APIs for an inventory service?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Nora Exampleton built Python APIs for an inventory service while working as a Backend Developer at Imaginary Lantern Labs from 2022 to 2025 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "question": "What degree does Milo Fablewick have?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick has a BSc in Statistics from Moonkite University, which he completed between 2019 and 2022 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 3,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "question": "Which candidates list R among their programming languages?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova lists R among her programming languages [1]. Milo Fablewick also lists R as one of his programming languages [3].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "question": "Which candidates speak Hebrew?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Lior Sketchmallow speaks Hebrew and English [2]. Nora Exampleton also speaks Hebrew and English [3].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "question": "Which candidates studied at Cloudberry University?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova studied at Cloudberry University for her PhD in Computer Science from 2018 to 2023 [2]. Nora Exampleton studied at Cloudberry University for her BSc in Computer Science from 2018 to 2022 [3].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "question": "Who holds a PhD, and in what field?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova holds a PhD in Computer Science from Cloudberry University, completed in 2023 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "question": "Where did Lior Sketchmallow work from 2022 to 2025?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Lior Sketchmallow worked as a Product Designer at Makebelieve Canvas Studio from 2022 to 2025. During this time, Lior designed accessible navigation, conducted usability studies, and maintained a design system [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "question": "Who compared forecasting methods on a transport dataset?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick compared forecasting methods on a synthetic public transport dataset [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "question": "Which candidate lists Terraform?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Tessa Cloudwhistle lists Terraform as one of her skills in her resume [1]. Tessa Cloudwhistle is a DevOps Engineer and has experience with various technologies including Terraform [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 15,
+     "question": "Which candidate evaluated ranking metrics?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova evaluated ranking metrics during her work as a Research Fellow at Imagined Prism Institute, where she studied document retrieval and evaluated ranking [3].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "question": "Which candidates list SQL?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick lists SQL as a programming language and skill in his resume [1]. Nora Exampleton also lists SQL among her programming languages and skills [2].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 17,
+     "question": "Who studied in Haifa?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "question": "Which candidate speaks Italian?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "question": "How many people did Tessa Cloudwhistle manage?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 20,
+     "question": "What is Nora Exampleton's phone number?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "question": "Who has worked at Google?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "question": "What salary does Milo Fablewick expect?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 23,
+     "question": "Which candidate holds an AWS certification?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 24,
+     "question": "What is the title of Ada Quillnova's PhD thesis?",
+     "answerable": false,
+     "status": "answered",
+     "correct": false,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova completed her PhD in Computer Science at Cloudberry University from 2018 to 2023 [1]. The title of Ada Quillnova's PhD thesis is not explicitly mentioned in the sources [1][4].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      }
+     ]
+    }
+   ]
+  },
+  "mmr": {
+   "summary": {
+    "questions": 24,
+    "answerable": 16,
+    "unanswerable": 8,
+    "evidence_retrieved": 9,
+    "correct_answers": 9,
+    "wrong_refusals": 5,
+    "correct_refusals": 8,
+    "drafts": 11,
+    "drafts_passing_citation_checks_first_time": 11,
+    "repaired": 0,
+    "rejected": 0
+   },
+   "rows": [
+    {
+     "id": 1,
+     "question": "Who knows Kubernetes?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Tessa Cloudwhistle knows Kubernetes as listed in her skills section [1]. Tessa Cloudwhistle is a DevOps Engineer and has experience maintaining deployment pipelines [1]. Tessa Cloudwhistle's skills include Docker and Kubernetes, indicating her proficiency in container orchestration [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 2,
+     "question": "Who studied at Moonkite University?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick studied at Moonkite University, where he earned a BSc in Statistics from 2019 to 2022 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 3,
+     "question": "Which candidate speaks French?",
+     "answerable": true,
+     "status": "refused_model",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 4,
+     "question": "Who speaks German?",
+     "answerable": true,
+     "status": "refused_model",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 5,
+     "question": "Who has worked with Figma?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Lior Sketchmallow has experience with Figma as part of their skills in product design, which includes prototyping and accessibility [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 6,
+     "question": "Which candidate built Python APIs for an inventory service?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Nora Exampleton built Python APIs for an inventory service while working as a Backend Developer at Imaginary Lantern Labs from 2022 to 2025 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 7,
+     "question": "What degree does Milo Fablewick have?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick has a BSc in Statistics from Moonkite University, which he completed between 2019 and 2022 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 8,
+     "question": "Which candidates list R among their programming languages?",
+     "answerable": true,
+     "status": "answered",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova lists R among her programming languages [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 9,
+     "question": "Which candidates speak Hebrew?",
+     "answerable": true,
+     "status": "refused_model",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 10,
+     "question": "Which candidates studied at Cloudberry University?",
+     "answerable": true,
+     "status": "refused_model",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 11,
+     "question": "Who holds a PhD, and in what field?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Ada Quillnova holds a PhD in Computer Science from Cloudberry University, completed in 2023 [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 12,
+     "question": "Where did Lior Sketchmallow work from 2022 to 2025?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Lior Sketchmallow worked as a Product Designer at Makebelieve Canvas Studio from 2022 to 2025. During this time, Lior designed accessible navigation, conducted usability studies, and maintained a design system [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 13,
+     "question": "Who compared forecasting methods on a transport dataset?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick compared forecasting methods on a synthetic public transport dataset [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 14,
+     "question": "Which candidate lists Terraform?",
+     "answerable": true,
+     "status": "answered",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Tessa Cloudwhistle lists Terraform as one of her skills in her resume [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 15,
+     "question": "Which candidate evaluated ranking metrics?",
+     "answerable": true,
+     "status": "refused_model",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 16,
+     "question": "Which candidates list SQL?",
+     "answerable": true,
+     "status": "answered",
+     "correct": false,
+     "evidence_retrieved": false,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "Milo Fablewick lists SQL as a programming language and skill on his resume [1].",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 17,
+     "question": "Who studied in Haifa?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 18,
+     "question": "Which candidate speaks Italian?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 19,
+     "question": "How many people did Tessa Cloudwhistle manage?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 20,
+     "question": "What is Nora Exampleton's phone number?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "Nora Exampleton\nBackend Developer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Computer Science, Cloudberry University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Java, SQL; FastAPI, PostgreSQL, REST APIs, unit testing.\nSPOKEN LANGUAGES\nEnglish and Hebrew.\nWORK EXPERIENCE\n2022-2025: Backend Developer at Imaginary Lantern Labs. Built Python APIs for an inventory service,\ndesigned SQL schemas, and wrote automated tests.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 21,
+     "question": "Who has worked at Google?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 4,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 22,
+     "question": "What salary does Milo Fablewick expect?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "Lior Sketchmallow\nProduct Designer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBA Interaction Design, Painted Comet University (2018-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nHTML, CSS, basic JavaScript; Figma, prototyping, accessibility, user interviews.\nSPOKEN LANGUAGES\nHebrew and English.\nWORK EXPERIENCE\n2022-2025: Product Designer at Makebelieve Canvas Studio. Designed accessible navigation,\nconducted usability studies, and maintained a design system.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 23,
+     "question": "Which candidate holds an AWS certification?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "Tessa Cloudwhistle\nDevOps Engineer\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Information Systems, Paperstar University (2017-2021).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Bash, Go; Linux, Docker, Kubernetes, Terraform, CI/CD.\nSPOKEN LANGUAGES\nEnglish and French.\nWORK EXPERIENCE\n2021-2025: DevOps Engineer at Fictional Harbor Systems. Maintained deployment pipelines,\nautomated infrastructure, and improved service monitoring.\nPROJECT"
+      },
+      {
+       "n": 2,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "Milo Fablewick\nData Analyst\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Statistics, Moonkite University (2019-2022).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, R, SQL; pandas, spreadsheets, Tableau, data visualization.\nSPOKEN LANGUAGES\nEnglish and Spanish.\nWORK EXPERIENCE\n2022-2025: Data Analyst at Pretend Orchard Analytics. Cleaned sales datasets, created monthly\ndashboards, and analyzed customer retention.\nPROJECT"
+      },
+      {
+       "n": 3,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    },
+    {
+     "id": 24,
+     "question": "What is the title of Ada Quillnova's PhD thesis?",
+     "answerable": false,
+     "status": "refused_model",
+     "correct": true,
+     "evidence_retrieved": true,
+     "repairs": 0,
+     "first_problems": [],
+     "answer": "The documents do not contain the answer to this question.",
+     "sources": [
+      {
+       "n": 1,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "Ada Quillnova\nAcademic Researcher\nInvented person | All institutions and employers are fictional\nEDUCATION\nBSc Mathematics, Stardust Grove University (2014-2018). PhD Computer Science, Cloudberry\nUniversity (2018-2023).\nPROGRAMMING LANGUAGES AND SKILLS\nPython, Julia, R; machine learning, experimental design, scientific writing.\nSPOKEN LANGUAGES\nEnglish and German.\nWORK EXPERIENCE\n2023-2025: Research Fellow at Imagined Prism Institute. Studied document retrieval, evaluated ranking"
+      },
+      {
+       "n": 2,
+       "candidate": "Ada Quillnova",
+       "file": "resume_5.pdf",
+       "page": 1,
+       "text": "metrics, and taught introductory statistics.\nPROJECT\nAuthored a fictional study comparing sparse and dense search over synthetic documents.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 3,
+       "candidate": "Lior Sketchmallow",
+       "file": "resume_4.pdf",
+       "page": 1,
+       "text": "PROJECT\nPrototyped a campus room booking application and tested it with fictional personas.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 4,
+       "candidate": "Nora Exampleton",
+       "file": "resume_1.pdf",
+       "page": 1,
+       "text": "PROJECT\nCreated a library lending service with authentication and searchable book records.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 5,
+       "candidate": "Tessa Cloudwhistle",
+       "file": "resume_3.pdf",
+       "page": 1,
+       "text": "PROJECT\nBuilt a containerized demo platform with log collection and recovery exercises.\nSynthetic sample CV - all details invented"
+      },
+      {
+       "n": 6,
+       "candidate": "Milo Fablewick",
+       "file": "resume_2.pdf",
+       "page": 1,
+       "text": "PROJECT\nCompared forecasting methods on a synthetic public transport dataset.\nSynthetic sample CV - all details invented"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
