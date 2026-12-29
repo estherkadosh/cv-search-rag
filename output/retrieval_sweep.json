@@ -1,0 +1,193 @@
+{
+ "questions": 16,
+ "fetch_k": 20,
+ "embed_model": "all-MiniLM-L6-v2",
+ "similarity": {
+  "2": 0.688,
+  "3": 0.938,
+  "4": 0.938,
+  "6": 1.0,
+  "8": 1.0,
+  "10": 1.0
+ },
+ "mmr": {
+  "2": {
+   "0.0": 0.562,
+   "0.25": 0.562,
+   "0.5": 0.562,
+   "0.75": 0.562,
+   "1.0": 0.688
+  },
+  "3": {
+   "0.0": 0.562,
+   "0.25": 0.562,
+   "0.5": 0.562,
+   "0.75": 0.625,
+   "1.0": 0.938
+  },
+  "4": {
+   "0.0": 0.562,
+   "0.25": 0.562,
+   "0.5": 0.562,
+   "0.75": 0.625,
+   "1.0": 0.938
+  },
+  "6": {
+   "0.0": 0.562,
+   "0.25": 0.562,
+   "0.5": 0.562,
+   "0.75": 0.875,
+   "1.0": 1.0
+  },
+  "8": {
+   "0.0": 0.625,
+   "0.25": 0.625,
+   "0.5": 0.75,
+   "0.75": 0.938,
+   "1.0": 1.0
+  },
+  "10": {
+   "0.0": 1.0,
+   "0.25": 1.0,
+   "0.5": 1.0,
+   "0.75": 1.0,
+   "1.0": 1.0
+  }
+ },
+ "drops": [
+  {
+   "id": 1,
+   "question": "Who knows Kubernetes?",
+   "dropped": 2,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 2,
+   "question": "Who studied at Moonkite University?",
+   "dropped": 3,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 3,
+   "question": "Which candidate speaks French?",
+   "dropped": 3,
+   "dropped_with_evidence": 1,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  },
+  {
+   "id": 4,
+   "question": "Who speaks German?",
+   "dropped": 2,
+   "dropped_with_evidence": 1,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  },
+  {
+   "id": 5,
+   "question": "Who has worked with Figma?",
+   "dropped": 2,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 6,
+   "question": "Which candidate built Python APIs for an inventory service?",
+   "dropped": 3,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 7,
+   "question": "What degree does Milo Fablewick have?",
+   "dropped": 2,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 8,
+   "question": "Which candidates list R among their programming languages?",
+   "dropped": 3,
+   "dropped_with_evidence": 1,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  },
+  {
+   "id": 9,
+   "question": "Which candidates speak Hebrew?",
+   "dropped": 4,
+   "dropped_with_evidence": 2,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  },
+  {
+   "id": 10,
+   "question": "Which candidates studied at Cloudberry University?",
+   "dropped": 2,
+   "dropped_with_evidence": 2,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  },
+  {
+   "id": 11,
+   "question": "Who holds a PhD, and in what field?",
+   "dropped": 3,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 12,
+   "question": "Where did Lior Sketchmallow work from 2022 to 2025?",
+   "dropped": 3,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 13,
+   "question": "Who compared forecasting methods on a transport dataset?",
+   "dropped": 2,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 14,
+   "question": "Which candidate lists Terraform?",
+   "dropped": 2,
+   "dropped_with_evidence": 0,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": true
+  },
+  {
+   "id": 15,
+   "question": "Which candidate evaluated ranking metrics?",
+   "dropped": 3,
+   "dropped_with_evidence": 1,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  },
+  {
+   "id": 16,
+   "question": "Which candidates list SQL?",
+   "dropped": 2,
+   "dropped_with_evidence": 1,
+   "similarity_has_evidence": true,
+   "mmr_has_evidence": false
+  }
+ ],
+ "summary": {
+  "chunks_dropped": 41,
+  "dropped_with_evidence": 9,
+  "questions_losing_evidence": 7
+ },
+ "chunks_in_index": 10
+}

@@ -80,6 +80,23 @@ an answer in the CVs and 8 without. Every answer and passage is in
 - The citation checks never had to repair a real answer in these runs. The
   repair and reject paths are covered by tests only.
 
+### Retrieval only: k, lambda, and what MMR drops
+
+`python retrieval_sweep.py` makes no model calls. It asks, for the 16 answerable questions, whether every proving
+passage was retrieved. The whole index has 10 chunks, so k = 10 retrieves all of it.
+
+| k | 2 | 3 | 4 | 6 | 8 | 10 |
+|---|---:|---:|---:|---:|---:|---:|
+| Similarity | 69% | 94% | 94% | 100% | 100% | 100% |
+| MMR, λ = 0.5 | 56% | 56% | 56% | 56% | 75% | 100% |
+| MMR, λ = 0.75 | 56% | 62% | 62% | 88% | 94% | 100% |
+| MMR, λ = 1 (pure relevance) | 69% | 94% | 94% | 100% | 100% | 100% |
+
+At the shipped settings (k = 6, λ = 0.5) MMR dropped 41 chunks that similarity kept, across the
+16 questions. 9 of them held a proving passage, and
+7 questions lost their evidence. That is the whole gap between 16 and 9 correct answers:
+the variety MMR adds comes from other people's CVs. With five CVs and 10 chunks, these shares describe this index only.
+
 ## Limitations
 
 - **Ten chunks, six retrieved.** Similarity search sees 60% of the collection on
