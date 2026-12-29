@@ -78,7 +78,10 @@ def test_gold_set():
 
 
 def test_saved_summary_matches_saved_rows():
-    report = json.loads(evaluate.OUTPUT.read_text(encoding="utf-8"))
-    assert set(report["modes"]) == set(rag.MODES)
-    for part in report["modes"].values():
-        assert evaluate.summarise(part["rows"]) == part["summary"]
+    saved = sorted((rag.ROOT / "output").glob("evaluation*.json"))
+    assert len(saved) == 2  # gpt-4o-mini and gpt-6-luna
+    for path in saved:
+        report = json.loads(path.read_text(encoding="utf-8"))
+        assert set(report["modes"]) == set(rag.MODES)
+        for part in report["modes"].values():
+            assert evaluate.summarise(part["rows"]) == part["summary"]

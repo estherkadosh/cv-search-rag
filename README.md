@@ -49,7 +49,7 @@ pip install -r requirements.txt
 cp .env.example .env                  # add OPENAI_API_KEY
 python build_index.py                 # downloads the 80 MB model once
 python chat_cv_search.py
-python evaluate.py                    # every number below, about 50 model calls
+python evaluate.py                    # about 50 model calls; CHAT_MODEL picks the model
 ```
 
 Tests need no key and no model: `pip install -r requirements-dev.txt`, `pytest`.
@@ -79,6 +79,26 @@ an answer in the CVs and 8 without. Every answer and passage is in
   the degree and then said the title is not mentioned. True, but not a refusal.
 - The citation checks never had to repair a real answer in these runs. The
   repair and reject paths are covered by tests only.
+
+### A second model: gpt-6-luna
+
+`gpt-6-luna` is the default since 2026-12-29: OpenAI switches `gpt-4o-mini` off on
+14 January 2027. Same 24 questions, index and settings. gpt-6-luna accepts only
+its default temperature, 1, so answers can change from run to run; two runs gave
+the same counts. Every answer is in `output/evaluation-gpt-6-luna.json`.
+
+| | Similarity, k = 6 | MMR, k = 6, fetch 20, λ 0.5 |
+|---|---:|---:|
+| Proving passage retrieved | 16 of 16 | 9 of 16 |
+| Correct answers | 16 of 16 | 9 of 16 |
+| Wrong refusals | 0 of 16 | 5 of 16 |
+| Correct refusals | 8 of 8 | 8 of 8 |
+| Answers that passed the citation checks first time | 16 of 16 | 11 of 11 |
+
+- Retrieval does not depend on the model, so the MMR gap stays: the seven MMR
+  misses are the same missing passages.
+- The question gpt-4o-mini answered instead of refusing gets the fixed refusal
+  from gpt-6-luna.
 
 ### Retrieval only: k, lambda, and what MMR drops
 

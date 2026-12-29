@@ -16,6 +16,7 @@ CHUNK_SIZE, CHUNK_OVERLAP = 500, 50
 K, FETCH_K, LAMBDA = 6, 20, 0.5
 MODES = ("similarity", "mmr")  # similarity won on the gold set, see README
 MAX_REPAIRS = 1
+DEFAULT_MODEL = "gpt-6-luna"  # gpt-4o-mini is switched off on 14 Jan 2027
 
 CANDIDATES = {
     "resume_1.pdf": "Nora Exampleton",
@@ -179,5 +180,7 @@ def answer_question(question, store, generate, mode=MODES[0]):
 def openai_generate(model=None):
     from langchain_openai import ChatOpenAI
 
-    llm = ChatOpenAI(model=model or os.getenv("CHAT_MODEL") or "gpt-4o-mini", temperature=0).with_structured_output(Draft)
+    model = model or os.getenv("CHAT_MODEL") or DEFAULT_MODEL
+    fixed = {} if model.startswith("gpt-6") else {"temperature": 0}  # gpt-6 models accept only the default, 1
+    llm = ChatOpenAI(model=model, **fixed).with_structured_output(Draft)
     return lambda system, user: llm.invoke([("system", system), ("human", user)])
